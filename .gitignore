@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Data artifacts (regenerate with data/make_sample_data.py)
+data/sample.csv
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
